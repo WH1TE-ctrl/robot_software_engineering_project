@@ -1,0 +1,47 @@
+experiment:
+  name: strong_flat_kick
+  seed: 43
+
+simulation:
+  environment: mock
+  record_video: true
+
+kick:
+  leg: right
+  direction_deg: 0.0
+  strength: 0.95
+
+timing:
+  forward_swing: 0.16
+  contact: 0.08
+
+pd:
+  default:
+    kp: 95.0
+    kd: 4.5
+    maximum_torque: 120.0
+
+mock:
+  success_probability: 0.88
+  speed_noise_std: 0.12
+
+keyframes:
+  FORWARD_SWING:
+    duration: 0.16
+    joint_positions:
+      joint_00: -0.08
+      joint_01: 0.10
+      joint_02: 0.55
+      joint_03: -0.05
+      joint_04: -0.15
+      joint_05: 0.0
+    joint_velocities:
+      joint_00: 0.0
+      joint_01: 0.0
+      joint_02: 1.6
+      joint_03: 1.0
+      joint_04: 0.6
+      joint_05: 0.0
+    kp_scale: 1.3
+    kd_scale: 1.0
+    transition_type: quintic

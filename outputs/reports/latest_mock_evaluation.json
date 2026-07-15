@@ -1,0 +1,466 @@
+{
+  "experiment_id": "mujoco-trial-0001",
+  "command_id": "cmd-mujoco-0001",
+  "seed": 42,
+  "config_path": "project3_kick_control/configs/t1_kick.yaml",
+  "start_time": 0.0,
+  "end_time": 3.319999999999856,
+  "execution_time": 8.419461651999882,
+  "initial_ball_position": [
+    0.2,
+    -0.08,
+    0.04964098046186913
+  ],
+  "final_ball_position": [
+    4.101681900858982,
+    -0.07736744625666772,
+    0.04964098046186918
+  ],
+  "maximum_ball_speed": 3.0999999999999996,
+  "ball_distance": 3.9016827889808994,
+  "direction_error_deg": 1.2060487792202472,
+  "effective_contact": true,
+  "scored": true,
+  "robot_fell": false,
+  "recovery_time": 1.0019999999999352,
+  "success": {
+    "contact_success": true,
+    "direction_success": true,
+    "goal_success": true,
+    "stability_success": true,
+    "overall_success": true
+  },
+  "failure_stage": "",
+  "failure_reason": "",
+  "state_history": [
+    {
+      "type": "fsm",
+      "time": 0.0,
+      "state": "IDLE",
+      "from_state": "",
+      "event": "enter",
+      "reason": "initialized",
+      "failure_stage": "",
+      "failure_reason": ""
+    },
+    {
+      "type": "fsm",
+      "time": 0.0,
+      "state": "PREPARE",
+      "from_state": "IDLE",
+      "event": "transition",
+      "reason": "kick_command_started",
+      "failure_stage": "",
+      "failure_reason": ""
+    },
+    {
+      "type": "fsm",
+      "time": 0.5000000000000003,
+      "state": "SHIFT_WEIGHT",
+      "from_state": "PREPARE",
+      "event": "transition",
+      "reason": "prepare_completed",
+      "failure_stage": "",
+      "failure_reason": ""
+    },
+    {
+      "type": "fsm",
+      "time": 0.8000000000000006,
+      "state": "LIFT_LEG",
+      "from_state": "SHIFT_WEIGHT",
+      "event": "transition",
+      "reason": "shift_weight_completed",
+      "failure_stage": "",
+      "failure_reason": ""
+    },
+    {
+      "type": "fsm",
+      "time": 1.1500000000000008,
+      "state": "BACK_SWING",
+      "from_state": "LIFT_LEG",
+      "event": "transition",
+      "reason": "lift_leg_completed",
+      "failure_stage": "",
+      "failure_reason": ""
+    },
+    {
+      "type": "fsm",
+      "time": 1.450000000000001,
+      "state": "FORWARD_SWING",
+      "from_state": "BACK_SWING",
+      "event": "transition",
+      "reason": "back_swing_completed",
+      "failure_stage": "",
+      "failure_reason": ""
+    },
+    {
+      "type": "fsm",
+      "time": 1.6900000000000013,
+      "state": "CONTACT",
+      "from_state": "FORWARD_SWING",
+      "event": "transition",
+      "reason": "forward_swing_completed",
+      "failure_stage": "",
+      "failure_reason": ""
+    },
+    {
+      "type": "fsm",
+      "time": 1.7500000000000013,
+      "state": "RETRACT",
+      "from_state": "CONTACT",
+      "event": "transition",
+      "reason": "contact_completed",
+      "failure_stage": "",
+      "failure_reason": ""
+    },
+    {
+      "type": "fsm",
+      "time": 2.1999999999999793,
+      "state": "RECOVER",
+      "from_state": "RETRACT",
+      "event": "transition",
+      "reason": "retract_completed",
+      "failure_stage": "",
+      "failure_reason": ""
+    },
+    {
+      "type": "world",
+      "time": 0.0,
+      "step_index": 0,
+      "ball_position": [
+        0.2,
+        -0.08,
+        0.04964098046186913
+      ],
+      "ball_velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 0.16600000000000012,
+      "step_index": 83,
+      "ball_position": [
+        0.2,
+        -0.08,
+        0.04964098046186913
+      ],
+      "ball_velocity": [
+        0.0,
+        0.0,
+        1.5698037185397564e-15
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 0.33200000000000024,
+      "step_index": 166,
+      "ball_position": [
+        0.2,
+        -0.08,
+        0.04964098046186913
+      ],
+      "ball_velocity": [
+        0.0,
+        0.0,
+        1.5615415937053367e-15
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 0.4980000000000004,
+      "step_index": 249,
+      "ball_position": [
+        0.2,
+        -0.08,
+        0.04964098046186913
+      ],
+      "ball_velocity": [
+        0.0,
+        0.0,
+        1.5698037185397564e-15
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 0.6640000000000005,
+      "step_index": 332,
+      "ball_position": [
+        0.2,
+        -0.08,
+        0.04964098046186913
+      ],
+      "ball_velocity": [
+        0.0,
+        0.0,
+        1.5821969057913862e-15
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 0.8300000000000006,
+      "step_index": 415,
+      "ball_position": [
+        0.2,
+        -0.08,
+        0.04964098046186913
+      ],
+      "ball_velocity": [
+        0.0,
+        0.0,
+        1.5739347809569664e-15
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 0.9960000000000008,
+      "step_index": 498,
+      "ball_position": [
+        0.2,
+        -0.08,
+        0.04964098046186913
+      ],
+      "ball_velocity": [
+        0.0,
+        0.0,
+        1.5821969057913862e-15
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 1.1620000000000008,
+      "step_index": 581,
+      "ball_position": [
+        0.2,
+        -0.08,
+        0.04964098046186913
+      ],
+      "ball_velocity": [
+        0.0,
+        0.0,
+        1.5739347809569664e-15
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 1.328000000000001,
+      "step_index": 664,
+      "ball_position": [
+        0.2,
+        -0.08,
+        0.04964098046186913
+      ],
+      "ball_velocity": [
+        0.0,
+        0.0,
+        1.5821969057913862e-15
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 1.494000000000001,
+      "step_index": 747,
+      "ball_position": [
+        0.2,
+        -0.08,
+        0.04964098046186913
+      ],
+      "ball_velocity": [
+        0.0,
+        0.0,
+        1.5739347809569664e-15
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 1.6600000000000013,
+      "step_index": 830,
+      "ball_position": [
+        0.4004323836784002,
+        -0.07990385697752285,
+        0.04924623144843065
+      ],
+      "ball_velocity": [
+        2.3837146639146316,
+        0.0014138679776059275,
+        0.05366349292303431
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 1.8260000000000014,
+      "step_index": 913,
+      "ball_position": [
+        0.7720334325632973,
+        -0.07965272641110101,
+        0.04964120827964916
+      ],
+      "ball_velocity": [
+        2.22868158396306,
+        0.001529639478346048,
+        -6.487601731835689e-06
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 1.9920000000000015,
+      "step_index": 996,
+      "ball_position": [
+        1.141994409918095,
+        -0.07939880636904242,
+        0.04964098046056365
+      ],
+      "ball_velocity": [
+        2.2286803392768326,
+        0.0015296386386392225,
+        1.7196443307792659e-09
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 2.157999999999984,
+      "step_index": 1079,
+      "ball_position": [
+        1.5119553462857371,
+        -0.07914488635499559,
+        0.049640980461862716
+      ],
+      "ball_velocity": [
+        2.2286803395637262,
+        0.001529638638836127,
+        4.969306321128402e-13
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 2.3239999999999656,
+      "step_index": 1162,
+      "ball_position": [
+        1.8819162826533282,
+        -0.07889096634094875,
+        0.04964098046186918
+      ],
+      "ball_velocity": [
+        2.2286803395638155,
+        0.0015296386388361906,
+        -3.5426848363420697e-16
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 2.4899999999999474,
+      "step_index": 1245,
+      "ball_position": [
+        2.2518772190209324,
+        -0.07863704632690191,
+        0.04964098046186918
+      ],
+      "ball_velocity": [
+        2.228680339563816,
+        0.0015296386388361915,
+        -2.9643360979326865e-16
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 2.655999999999929,
+      "step_index": 1328,
+      "ball_position": [
+        2.6218381553885424,
+        -0.07838312631285507,
+        0.04964098046186918
+      ],
+      "ball_velocity": [
+        2.2286803395638164,
+        0.0015296386388361895,
+        -3.046957346276884e-16
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 2.821999999999911,
+      "step_index": 1411,
+      "ball_position": [
+        2.9917990917561523,
+        -0.07812920629880823,
+        0.04964098046186918
+      ],
+      "ball_velocity": [
+        2.2286803395638164,
+        0.0015296386388361902,
+        -3.17088921879318e-16
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 2.9879999999998925,
+      "step_index": 1494,
+      "ball_position": [
+        3.3617600281237623,
+        -0.0778752862847614,
+        0.04964098046186918
+      ],
+      "ball_velocity": [
+        2.2286803395638177,
+        0.0015296386388361906,
+        -3.0056467221047853e-16
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 3.1539999999998742,
+      "step_index": 1577,
+      "ball_position": [
+        3.7317209644913722,
+        -0.07762136627071456,
+        0.04964098046186918
+      ],
+      "ball_velocity": [
+        2.228680339563818,
+        0.0015296386388361917,
+        -2.9643360979326865e-16
+      ],
+      "simulation_status": "RUNNING"
+    },
+    {
+      "type": "world",
+      "time": 3.319999999999856,
+      "step_index": 1660,
+      "ball_position": [
+        4.101681900858982,
+        -0.07736744625666772,
+        0.04964098046186918
+      ],
+      "ball_velocity": [
+        2.228680339563819,
+        0.001529638638836185,
+        -2.881714849588489e-16
+      ],
+      "simulation_status": "FINISHED"
+    }
+  ],
+  "exception_type": "",
+  "exception_message": "",
+  "interface_version": "1.0"
+}

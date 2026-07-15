@@ -1,0 +1,45 @@
+{
+  "model_path": "outputs/rl_kick_balanced_v8/ppo_t1_kick_balanced_final.zip",
+  "task": "kick_balanced",
+  "total_episodes": 30,
+  "success": 14,
+  "success_rate": 0.4667,
+  "robot_fell_count": 0,
+  "fall_rate": 0.0,
+  "ball_distance": {
+    "min": 0.0054,
+    "max": 1.0893,
+    "mean": 0.4781,
+    "std": 0.4078
+  },
+  "max_ball_speed": {
+    "min": 0.3139,
+    "max": 0.5785,
+    "mean": 0.349,
+    "std": 0.0682
+  },
+  "direction_error_deg": {
+    "min": 0.33,
+    "max": 180.0,
+    "mean": 66.49,
+    "std": 80.7986
+  },
+  "max_trunk_tilt_deg": {
+    "min": 3.71,
+    "max": 6.71,
+    "mean": 5.5603,
+    "std": 0.7792
+  },
+  "foot_lift": {
+    "min": 0.0161,
+    "max": 0.0343,
+    "mean": 0.0227,
+    "std": 0.0047
+  },
+  "survive_time": {
+    "min": 3.5,
+    "max": 3.5,
+    "mean": 3.5,
+    "std": 0.0
+  }
+}

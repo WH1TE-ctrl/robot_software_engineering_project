@@ -1,0 +1,66 @@
+{
+  "environment": "mujoco",
+  "config_path": "project3_kick_control/configs/mujoco_kick.yaml",
+  "total_trials": 30,
+  "success_counts": {
+    "contact_success": 29,
+    "direction_success": 29,
+    "goal_success": 1,
+    "stability_success": 30,
+    "overall_success": 29
+  },
+  "success_rates": {
+    "contact_success": 0.9666666666666667,
+    "direction_success": 0.9666666666666667,
+    "goal_success": 0.03333333333333333,
+    "stability_success": 1.0,
+    "overall_success": 0.9666666666666667
+  },
+  "metrics": {
+    "direction_error_deg": {
+      "count": 30,
+      "mean": 4.050119763305423,
+      "std": 3.0176870750307025,
+      "min": 0.04501272798093144,
+      "max": 13.952582331104617
+    },
+    "maximum_ball_speed": {
+      "count": 30,
+      "mean": 1.9478044503432166,
+      "std": 0.3391818565440009,
+      "min": 0.1824339199992716,
+      "max": 2.2035056316826744
+    },
+    "ball_distance": {
+      "count": 30,
+      "mean": 2.1002290005129542,
+      "std": 0.4730935707130881,
+      "min": 0.18528573758872122,
+      "max": 2.7501700198603705
+    },
+    "recovery_time": {
+      "count": 30,
+      "mean": 1.0007999999999606,
+      "std": 0.0009797958970642127,
+      "min": 1.0000000000000007,
+      "max": 1.0019999999999005
+    }
+  },
+  "failure_breakdown": {
+    "mujoco_robot_fell": 1
+  },
+  "exception_trials": [],
+  "csv_path": "outputs/logs/trials.csv",
+  "output_files": {
+    "csv": "outputs/logs/trials.csv",
+    "summary_json": "outputs/reports/summary.json",
+    "summary_md": "outputs/reports/summary.md",
+    "contact_success_rate": "outputs/figures/contact_success_rate.png",
+    "direction_success_rate": "outputs/figures/direction_success_rate.png",
+    "goal_success_rate": "outputs/figures/goal_success_rate.png",
+    "direction_error": "outputs/figures/direction_error.png",
+    "ball_speed": "outputs/figures/ball_speed.png",
+    "ball_distance": "outputs/figures/ball_distance.png",
+    "recovery_time": "outputs/figures/recovery_time.png"
+  }
+}

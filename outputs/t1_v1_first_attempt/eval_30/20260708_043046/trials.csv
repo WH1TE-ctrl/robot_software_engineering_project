@@ -1,0 +1,31 @@
+trial_index,seed,ball_distance,max_ball_speed,direction_error_deg,goal_scored,ball_past_goal_x,robot_stable,max_trunk_tilt_deg,robot_fell,simulation_crashed,success,failure_reason,kick_power,kicking_leg,total_time_s,actual_direction_deg,final_ball_x,final_ball_y,final_ball_z
+0,1000,0.0054,0.3139,180.0,False,False,False,93.2,True,False,False,distance=0.01<0.5; dir_err=180.0>20.0; ball_not_forward,0.721233268092272,right,4.998,0.0,0.2181,-0.0921,0.0496
+1,1001,1.3406,0.5349,2.91,False,False,False,93.32,True,False,True,,0.7195781915083986,right,4.998,0.05,1.5256,-0.088,0.0496
+2,1002,1.3412,0.5162,1.83,False,False,False,93.32,True,False,True,,0.7417912713342065,right,4.998,-0.07,1.5275,-0.0797,0.0496
+3,1003,1.3211,0.4914,2.45,False,False,False,93.16,True,False,True,,0.75346275644622,right,4.998,-0.08,1.5095,-0.0808,0.0496
+4,1004,1.2081,0.4273,0.29,False,False,False,93.37,True,False,True,,0.7080483073554192,right,4.998,0.07,1.4017,-0.0569,0.0496
+5,1005,0.7858,0.2862,1.95,False,False,False,93.25,True,False,True,,0.7212246899972066,right,4.998,0.0,0.9897,-0.0825,0.0496
+6,1006,0.5524,0.3139,21.23,False,False,False,93.38,True,False,False,dir_err=21.2>20.0,0.7721263553776977,right,4.998,-19.79,0.7313,-0.2637,0.0496
+7,1007,1.3272,0.523,0.26,False,False,False,93.13,True,False,True,,0.726455623046961,right,4.998,-0.06,1.5138,-0.0659,0.0496
+8,1008,1.1139,0.4,0.97,False,False,False,93.24,True,False,True,,0.7100429577883365,right,4.998,0.06,1.31,-0.0624,0.0496
+9,1009,1.0391,0.3804,1.74,False,False,False,93.32,True,False,True,,0.7548242245088221,right,4.998,0.03,1.2366,-0.0963,0.0496
+10,1010,1.3371,0.5551,0.62,False,False,False,93.12,True,False,True,,0.7418123331673402,right,4.998,0.02,1.5211,-0.0985,0.0496
+11,1011,0.4414,0.3139,19.61,False,False,False,93.36,True,False,False,distance=0.44<0.5,0.7477886893123404,right,4.998,-17.76,0.6288,-0.2297,0.0496
+12,1012,1.229,0.6431,1.08,False,False,False,93.18,True,False,True,,0.756233201367474,right,4.998,-0.08,1.4074,-0.0639,0.0496
+13,1013,1.18,0.417,0.52,False,False,False,93.2,True,False,True,,0.7022317757517967,right,4.998,0.04,1.3746,-0.0817,0.0496
+14,1014,1.3272,0.5083,1.41,False,False,False,93.42,True,False,True,,0.7933884475410077,right,4.998,-0.08,1.5141,-0.0881,0.0496
+15,1015,0.0764,0.3139,1.92,False,False,False,93.34,True,False,False,distance=0.08<0.5,0.7866441313680662,right,4.998,-0.0,0.2835,-0.0864,0.0496
+16,1016,0.0054,0.3139,180.0,False,False,False,93.26,True,False,False,distance=0.01<0.5; dir_err=180.0>20.0; ball_not_forward,0.7332385266808864,right,4.998,0.0,0.2186,-0.0684,0.0496
+17,1017,1.3262,0.499,1.75,False,False,False,93.17,True,False,True,,0.7512620617927427,right,4.998,-0.05,1.5137,-0.0639,0.0496
+18,1018,1.1547,0.405,2.12,False,False,False,93.26,True,False,True,,0.7499641887297946,right,4.998,0.06,1.3497,-0.0661,0.0496
+19,1019,1.2801,0.6144,1.72,False,False,False,93.28,True,False,True,,0.7206019447013886,right,4.998,-0.01,1.46,-0.0809,0.0496
+20,1020,0.4347,0.3139,3.68,False,False,False,93.2,True,False,False,distance=0.43<0.5,0.7146932723457261,right,4.998,-6.53,0.6453,-0.1451,0.0496
+21,1021,0.3262,0.3139,20.17,False,False,False,93.33,True,False,False,distance=0.33<0.5; dir_err=20.2>20.0,0.7192566065641514,right,4.998,-17.93,0.5229,-0.1775,0.0496
+22,1022,1.3329,0.5536,2.85,False,False,False,93.22,True,False,True,,0.7869125425130815,right,4.998,-0.02,1.5167,-0.0753,0.0496
+23,1023,0.6084,0.3139,18.47,False,False,False,93.4,True,False,True,,0.7733332058844711,right,4.998,-21.23,0.7798,-0.3098,0.0496
+24,1024,0.6818,0.2581,0.6,False,False,False,93.36,True,False,True,,0.7753067333892184,right,4.998,-0.0,0.8868,-0.0604,0.0496
+25,1025,0.9974,0.3875,1.5,False,False,False,93.33,True,False,True,,0.7645638187650754,right,4.998,0.04,1.1956,-0.0766,0.0496
+26,1026,0.3811,0.3139,13.96,False,False,False,93.2,True,False,False,distance=0.38<0.5,0.7285574678828257,right,4.998,-14.62,0.578,-0.1753,0.0496
+27,1027,0.8034,0.354,2.74,False,False,False,93.2,True,False,True,,0.7491958833290563,right,4.998,0.04,1.0045,-0.0892,0.0496
+28,1028,0.6727,0.3432,3.02,False,False,False,93.3,True,False,True,,0.7424569830595821,right,4.998,0.04,0.8758,-0.0879,0.0496
+29,1029,1.3182,0.479,2.2,False,False,False,93.12,True,False,True,,0.7170198412744618,right,4.998,-0.07,1.5071,-0.0723,0.0496

@@ -1,0 +1,60 @@
+[
+  {
+    "variant": "residual_kick_hard",
+    "goal_success": 0.43333333333333335,
+    "overall_success": 1.0,
+    "contact_success": 1.0,
+    "direction_success": 1.0,
+    "stability_success": 1.0,
+    "mean_ball_distance": 2.6308158605842418,
+    "mean_max_ball_speed": 2.216665130361732,
+    "mean_direction_error": 4.86608430070218,
+    "mean_final_ball_x": 2.9678796672105308,
+    "failure_breakdown": {
+      "short_of_goal_line": 17
+    }
+  },
+  {
+    "variant": "residual_kick_hard_s088",
+    "goal_success": 0.9666666666666667,
+    "overall_success": 1.0,
+    "contact_success": 1.0,
+    "direction_success": 1.0,
+    "stability_success": 1.0,
+    "mean_ball_distance": 2.7660422027940106,
+    "mean_max_ball_speed": 2.5286152103617323,
+    "mean_direction_error": 4.866084300702168,
+    "mean_final_ball_x": 3.102338069751804,
+    "failure_breakdown": {
+      "wide_of_goal": 1
+    }
+  },
+  {
+    "variant": "residual_kick_hard_s090",
+    "goal_success": 0.9666666666666667,
+    "overall_success": 1.0,
+    "contact_success": 1.0,
+    "direction_success": 1.0,
+    "stability_success": 1.0,
+    "mean_ball_distance": 2.765607810135352,
+    "mean_max_ball_speed": 2.5766075303617324,
+    "mean_direction_error": 4.866084300702026,
+    "mean_final_ball_x": 3.1019082627017656,
+    "failure_breakdown": {
+      "wide_of_goal": 1
+    }
+  },
+  {
+    "variant": "residual_kick_hard_s092_swing",
+    "goal_success": 1.0,
+    "overall_success": 1.0,
+    "contact_success": 1.0,
+    "direction_success": 1.0,
+    "stability_success": 1.0,
+    "mean_ball_distance": 2.761121154994356,
+    "mean_max_ball_speed": 2.5946772976374044,
+    "mean_direction_error": 4.120861460263772,
+    "mean_final_ball_x": 3.10216567478219,
+    "failure_breakdown": {}
+  }
+]

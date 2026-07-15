@@ -1,0 +1,34 @@
+[batch] seed=42 fell=False stab=True goal=True dist=3.90
+[batch] seed=43 fell=False stab=True goal=True dist=3.92
+[batch] seed=44 fell=False stab=True goal=True dist=3.91
+[batch] seed=45 fell=False stab=True goal=True dist=3.91
+[batch] seed=46 fell=False stab=True goal=True dist=3.89
+[batch] seed=47 fell=False stab=True goal=True dist=3.91
+[batch] seed=48 fell=False stab=True goal=True dist=3.90
+[batch] seed=49 fell=False stab=True goal=True dist=3.92
+[batch] seed=50 fell=False stab=True goal=True dist=3.90
+[batch] seed=51 fell=False stab=True goal=True dist=3.91
+[batch] seed=52 fell=False stab=True goal=True dist=3.88
+[batch] seed=53 fell=False stab=True goal=True dist=3.90
+[batch] seed=54 fell=False stab=True goal=True dist=3.89
+[batch] seed=55 fell=False stab=True goal=True dist=3.92
+[batch] seed=56 fell=False stab=True goal=True dist=3.88
+[batch] seed=57 fell=False stab=True goal=True dist=3.92
+[batch] seed=58 fell=False stab=True goal=True dist=3.90
+[batch] seed=59 fell=False stab=True goal=True dist=3.91
+[batch] seed=60 fell=False stab=True goal=True dist=3.91
+[batch] seed=61 fell=False stab=True goal=True dist=3.90
+[batch] seed=62 fell=False stab=True goal=True dist=3.88
+[batch] seed=63 fell=False stab=True goal=True dist=3.90
+[batch] seed=64 fell=False stab=True goal=True dist=3.90
+[batch] seed=65 fell=False stab=True goal=True dist=3.91
+[batch] seed=66 fell=False stab=True goal=True dist=3.92
+[batch] seed=67 fell=False stab=True goal=True dist=3.92
+[batch] seed=68 fell=False stab=True goal=True dist=3.89
+[batch] seed=69 fell=False stab=True goal=True dist=3.90
+[batch] seed=70 fell=False stab=True goal=True dist=3.89
+[batch] seed=71 fell=False stab=True goal=True dist=3.91
+[batch] Wrote outputs/t1_stable_batch.csv
+[batch] Wrote outputs/t1_stable_batch_summary.json
+[batch] Wrote docs/t1_stable_batch_report.md
+[batch] batch_passed=True

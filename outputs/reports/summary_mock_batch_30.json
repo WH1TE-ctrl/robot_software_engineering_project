@@ -1,0 +1,66 @@
+{
+  "environment": "mock",
+  "config_path": "project3_kick_control/configs/batch_test.yaml",
+  "total_trials": 30,
+  "success_counts": {
+    "contact_success": 28,
+    "direction_success": 28,
+    "goal_success": 3,
+    "stability_success": 26,
+    "overall_success": 28
+  },
+  "success_rates": {
+    "contact_success": 0.9333333333333333,
+    "direction_success": 0.9333333333333333,
+    "goal_success": 0.1,
+    "stability_success": 0.8666666666666667,
+    "overall_success": 0.9333333333333333
+  },
+  "metrics": {
+    "direction_error_deg": {
+      "count": 30,
+      "mean": 16.69690883843641,
+      "std": 43.780234851640714,
+      "min": 0.277369295081707,
+      "max": 180.0
+    },
+    "maximum_ball_speed": {
+      "count": 30,
+      "mean": 1.951424850754165,
+      "std": 0.533567554574582,
+      "min": 0.0,
+      "max": 2.3345467947099023
+    },
+    "ball_distance": {
+      "count": 30,
+      "mean": 2.3117689331683113,
+      "std": 0.6314030489195704,
+      "min": 0.0,
+      "max": 2.7776744468864067
+    },
+    "recovery_time": {
+      "count": 28,
+      "mean": 1.0019999999999005,
+      "std": 5.718522917838173e-17,
+      "min": 1.0019999999999003,
+      "max": 1.0019999999999005
+    }
+  },
+  "failure_breakdown": {
+    "mock_robot_fell": 2
+  },
+  "exception_trials": [],
+  "csv_path": "outputs/logs/trials.csv",
+  "output_files": {
+    "csv": "outputs/logs/trials.csv",
+    "summary_json": "outputs/reports/summary.json",
+    "summary_md": "outputs/reports/summary.md",
+    "contact_success_rate": "outputs/figures/contact_success_rate.png",
+    "direction_success_rate": "outputs/figures/direction_success_rate.png",
+    "goal_success_rate": "outputs/figures/goal_success_rate.png",
+    "direction_error": "outputs/figures/direction_error.png",
+    "ball_speed": "outputs/figures/ball_speed.png",
+    "ball_distance": "outputs/figures/ball_distance.png",
+    "recovery_time": "outputs/figures/recovery_time.png"
+  }
+}

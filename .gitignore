@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+
+# 大文件可选排除（提交时可删此行以包含视频）
+# outputs/videos/*.mp4

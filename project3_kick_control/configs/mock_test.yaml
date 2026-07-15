@@ -1,0 +1,22 @@
+experiment:
+  name: mock_failure_modes
+  seed: 100
+
+simulation:
+  environment: mock
+  max_duration: 5.0
+  render: false
+  record_video: false
+
+mock:
+  success_probability: 0.75
+  contact_noise_std: 0.03
+  direction_noise_deg: 8.0
+  speed_noise_std: 0.15
+  fall_probability: 0.1
+  failure_mode: none
+  ball_friction: 0.1
+
+evaluation:
+  minimum_ball_distance: 0.4
+  direction_tolerance_deg: 25.0

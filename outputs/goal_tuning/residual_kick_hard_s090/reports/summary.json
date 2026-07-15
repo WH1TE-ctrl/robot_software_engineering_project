@@ -1,0 +1,64 @@
+{
+  "environment": "mock",
+  "config_path": "project3_kick_control/configs/residual_kick_hard_s090.yaml",
+  "total_trials": 30,
+  "success_counts": {
+    "contact_success": 30,
+    "direction_success": 30,
+    "goal_success": 29,
+    "stability_success": 30,
+    "overall_success": 30
+  },
+  "success_rates": {
+    "contact_success": 1.0,
+    "direction_success": 1.0,
+    "goal_success": 0.9666666666666667,
+    "stability_success": 1.0,
+    "overall_success": 1.0
+  },
+  "metrics": {
+    "direction_error_deg": {
+      "count": 30,
+      "mean": 4.866084300702026,
+      "std": 3.7058649006791726,
+      "min": 0.2773692950790789,
+      "max": 16.70231223609351
+    },
+    "maximum_ball_speed": {
+      "count": 30,
+      "mean": 2.5766075303617324,
+      "std": 0.0968680101218071,
+      "min": 2.354841119700735,
+      "max": 2.8144699947099023
+    },
+    "ball_distance": {
+      "count": 30,
+      "mean": 2.765607810135352,
+      "std": 0.031036821820412935,
+      "min": 2.72520004161583,
+      "max": 2.8732182490070564
+    },
+    "recovery_time": {
+      "count": 30,
+      "mean": 1.0019999999999005,
+      "std": 1.9428021781574452e-16,
+      "min": 1.0019999999998996,
+      "max": 1.0019999999999005
+    }
+  },
+  "failure_breakdown": {},
+  "exception_trials": [],
+  "csv_path": "outputs/goal_tuning/residual_kick_hard_s090/logs/trials.csv",
+  "output_files": {
+    "csv": "outputs/goal_tuning/residual_kick_hard_s090/logs/trials.csv",
+    "summary_json": "outputs/goal_tuning/residual_kick_hard_s090/reports/summary.json",
+    "summary_md": "outputs/goal_tuning/residual_kick_hard_s090/reports/summary.md",
+    "contact_success_rate": "outputs/goal_tuning/residual_kick_hard_s090/figures/contact_success_rate.png",
+    "direction_success_rate": "outputs/goal_tuning/residual_kick_hard_s090/figures/direction_success_rate.png",
+    "goal_success_rate": "outputs/goal_tuning/residual_kick_hard_s090/figures/goal_success_rate.png",
+    "direction_error": "outputs/goal_tuning/residual_kick_hard_s090/figures/direction_error.png",
+    "ball_speed": "outputs/goal_tuning/residual_kick_hard_s090/figures/ball_speed.png",
+    "ball_distance": "outputs/goal_tuning/residual_kick_hard_s090/figures/ball_distance.png",
+    "recovery_time": "outputs/goal_tuning/residual_kick_hard_s090/figures/recovery_time.png"
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "experiment_id": "chip-01",
+    "seed": 42,
+    "maximum_ball_z_speed": 5.06946729989598,
+    "ball_peak_height": 1.354797486746326,
+    "maximum_ball_speed": 5.985524097223629,
+    "robot_fell": false,
+    "chip_success": true,
+    "note": "A3 调参前备份（strength=0.95, loft=42, impulse=1.50）"
+  }
+]

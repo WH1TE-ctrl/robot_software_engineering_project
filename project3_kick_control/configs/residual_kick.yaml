@@ -1,0 +1,259 @@
+experiment:
+  name: residual_flat_kick
+  seed: 42
+
+interface:
+  version: "1.0"
+
+simulation:
+  timestep: 0.002
+  control_frequency: 200
+  max_duration: 8.0
+  render: false
+  record_video: false
+  environment: mock
+
+robot:
+  model_path: ""
+  joint_mapping_path: "project3_kick_control/configs/joint_mapping.example.yaml"
+  initial_pose: stand
+
+kick:
+  leg: right
+  direction_deg: 0.0
+  strength: 0.75
+
+ball:
+  initial_position: [0.35, -0.08, 0.11]
+  minimum_contact_speed: 0.1
+
+goal:
+  center: [3.0, 0.0, 0.5]
+  width: 1.5
+  height: 1.0
+
+timing:
+  prepare: 0.6
+  shift_weight: 0.5
+  lift_leg: 0.35
+  back_swing: 0.25
+  forward_swing: 0.2
+  contact: 0.1
+  retract: 0.35
+  recover: 0.8
+
+pd:
+  default:
+    kp: 80.0
+    kd: 4.0
+    maximum_torque: 100.0
+
+balance:
+  enabled: true
+  roll_kp: 0.2
+  roll_kd: 0.02
+  pitch_kp: 0.2
+  pitch_kd: 0.02
+  maximum_correction: 0.15
+  enabled_phases:
+    - SHIFT_WEIGHT
+    - LIFT_LEG
+    - BACK_SWING
+    - FORWARD_SWING
+    - RECOVER
+
+evaluation:
+  minimum_ball_distance: 0.5
+  direction_tolerance_deg: 20.0
+  torso_min_height: 0.55
+  maximum_roll_deg: 35.0
+  maximum_pitch_deg: 35.0
+  stable_roll_deg: 8.0
+  stable_pitch_deg: 8.0
+  stable_angular_velocity: 0.3
+  stable_duration: 1.0
+
+mock:
+  success_probability: 1.0
+  contact_noise_std: 0.0
+  direction_noise_deg: 0.0
+  speed_noise_std: 0.0
+  fall_probability: 0.0
+  failure_mode: none
+  ball_friction: 0.08
+
+batch:
+  trials: 30
+  seed_start: 42
+  ball_position_noise_xy: 0.03
+
+rl:
+  max_residual: 0.08
+  ball_position_noise_xy: 0.02
+  total_timesteps: 20000
+  learning_rate: 0.0003
+  n_steps: 512
+  batch_size: 64
+  gamma: 0.99
+  reward_alive: 0.01
+  reward_ball_progress: 0.8
+  reward_ball_speed: 0.05
+  reward_direction: 0.4
+  reward_stability: 0.3
+  reward_contact: 1.0
+  reward_goal: 5.0
+  penalty_fall: 3.0
+
+keyframes:
+  PREPARE:
+    duration: 0.6
+    joint_positions:
+      joint_00: 0.0
+      joint_01: 0.0
+      joint_02: 0.0
+      joint_03: 0.0
+      joint_04: 0.0
+      joint_05: 0.0
+    joint_velocities:
+      joint_00: 0.0
+      joint_01: 0.0
+      joint_02: 0.0
+      joint_03: 0.0
+      joint_04: 0.0
+      joint_05: 0.0
+    kp_scale: 1.0
+    kd_scale: 1.0
+    transition_type: quintic
+  SHIFT_WEIGHT:
+    duration: 0.5
+    joint_positions:
+      joint_00: -0.08
+      joint_01: 0.10
+      joint_02: 0.0
+      joint_03: 0.0
+      joint_04: 0.0
+      joint_05: 0.0
+    joint_velocities:
+      joint_00: 0.0
+      joint_01: 0.0
+      joint_02: 0.0
+      joint_03: 0.0
+      joint_04: 0.0
+      joint_05: 0.0
+    kp_scale: 1.0
+    kd_scale: 1.0
+    transition_type: quintic
+  LIFT_LEG:
+    duration: 0.35
+    joint_positions:
+      joint_00: -0.10
+      joint_01: 0.12
+      joint_02: 0.25
+      joint_03: -0.55
+      joint_04: 0.25
+      joint_05: 0.0
+    joint_velocities:
+      joint_00: 0.0
+      joint_01: 0.0
+      joint_02: 0.0
+      joint_03: 0.0
+      joint_04: 0.0
+      joint_05: 0.0
+    kp_scale: 1.0
+    kd_scale: 1.0
+    transition_type: quintic
+  BACK_SWING:
+    duration: 0.25
+    joint_positions:
+      joint_00: -0.10
+      joint_01: 0.12
+      joint_02: -0.20
+      joint_03: -0.45
+      joint_04: 0.20
+      joint_05: 0.0
+    joint_velocities:
+      joint_00: 0.0
+      joint_01: 0.0
+      joint_02: 0.0
+      joint_03: 0.0
+      joint_04: 0.0
+      joint_05: 0.0
+    kp_scale: 1.1
+    kd_scale: 1.0
+    transition_type: quintic
+  FORWARD_SWING:
+    duration: 0.2
+    joint_positions:
+      joint_00: -0.08
+      joint_01: 0.10
+      joint_02: 0.45
+      joint_03: -0.10
+      joint_04: -0.10
+      joint_05: 0.0
+    joint_velocities:
+      joint_00: 0.0
+      joint_01: 0.0
+      joint_02: 1.2
+      joint_03: 0.8
+      joint_04: 0.4
+      joint_05: 0.0
+    kp_scale: 1.2
+    kd_scale: 1.0
+    transition_type: quintic
+  CONTACT:
+    duration: 0.1
+    joint_positions:
+      joint_00: -0.08
+      joint_01: 0.10
+      joint_02: 0.50
+      joint_03: -0.05
+      joint_04: -0.10
+      joint_05: 0.0
+    joint_velocities:
+      joint_00: 0.0
+      joint_01: 0.0
+      joint_02: 1.0
+      joint_03: 0.5
+      joint_04: 0.2
+      joint_05: 0.0
+    kp_scale: 1.2
+    kd_scale: 1.0
+    transition_type: hold
+  RETRACT:
+    duration: 0.35
+    joint_positions:
+      joint_00: -0.10
+      joint_01: 0.12
+      joint_02: 0.10
+      joint_03: -0.35
+      joint_04: 0.15
+      joint_05: 0.0
+    joint_velocities:
+      joint_00: 0.0
+      joint_01: 0.0
+      joint_02: 0.0
+      joint_03: 0.0
+      joint_04: 0.0
+      joint_05: 0.0
+    kp_scale: 1.0
+    kd_scale: 1.0
+    transition_type: quintic
+  RECOVER:
+    duration: 0.8
+    joint_positions:
+      joint_00: 0.0
+      joint_01: 0.0
+      joint_02: 0.0
+      joint_03: 0.0
+      joint_04: 0.0
+      joint_05: 0.0
+    joint_velocities:
+      joint_00: 0.0
+      joint_01: 0.0
+      joint_02: 0.0
+      joint_03: 0.0
+      joint_04: 0.0
+      joint_05: 0.0
+    kp_scale: 1.0
+    kd_scale: 1.0
+    transition_type: quintic

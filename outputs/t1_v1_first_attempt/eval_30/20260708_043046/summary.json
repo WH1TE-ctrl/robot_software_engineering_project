@@ -1,0 +1,27 @@
+{
+  "timestamp": "20260708_043046",
+  "total": 30,
+  "success": 22,
+  "rate": 0.7333,
+  "goals": 0,
+  "crashes": 0,
+  "falls": 30,
+  "ball_distance": {
+    "min": 0.0054,
+    "max": 1.3412,
+    "mean": 0.8983,
+    "std": 0.4421
+  },
+  "max_ball_speed": {
+    "min": 0.2581,
+    "max": 0.6431,
+    "mean": 0.4134,
+    "std": 0.106
+  },
+  "direction_error_deg": {
+    "min": 0.2588,
+    "max": 180.0,
+    "mean": 16.4523,
+    "std": 44.1767
+  }
+}

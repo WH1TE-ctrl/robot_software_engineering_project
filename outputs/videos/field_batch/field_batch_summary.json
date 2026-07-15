@@ -1,0 +1,820 @@
+{
+  "config": "E:\\tt1\\project3_kick_control\\configs\\t1_kick_field.yaml",
+  "trials": 30,
+  "goal_count": 30,
+  "goal_rate": 1.0,
+  "overall_success_count": 30,
+  "fall_count": 0,
+  "reports": [
+    {
+      "experiment_id": "field-01",
+      "seed": 42,
+      "role": "前锋-左",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_01.mp4",
+      "direction_deg": -32.06336845751035,
+      "spawn_position": [
+        5.75,
+        0.9,
+        0.0
+      ],
+      "ball_initial_position": [
+        5.961769898249671,
+        0.6729460192039707,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.052031406460197854,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        17.496489997228682,
+        -6.5552310532478995,
+        0.04964098046186915
+      ]
+    },
+    {
+      "experiment_id": "field-02",
+      "seed": 43,
+      "role": "前锋-中",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_02.mp4",
+      "direction_deg": 6.519801751656985,
+      "spawn_position": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "ball_initial_position": [
+        6.30714352908978,
+        -0.045418636464292776,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05064066676057975,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        16.93942775953873,
+        1.173335993605676,
+        0.04964098046186916
+      ]
+    },
+    {
+      "experiment_id": "field-03",
+      "seed": 44,
+      "role": "前锋-右",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_03.mp4",
+      "direction_deg": 39.44440605136314,
+      "spawn_position": [
+        5.75,
+        -0.9,
+        0.0
+      ],
+      "ball_initial_position": [
+        6.032498758787753,
+        -0.7711805477290836,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05101121413071846,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        15.69466973647461,
+        7.179452155330703,
+        0.04964098046186917
+      ]
+    },
+    {
+      "experiment_id": "field-04",
+      "seed": 45,
+      "role": "边锋-左",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_04.mp4",
+      "direction_deg": -26.572305244743394,
+      "spawn_position": [
+        4.6,
+        1.3,
+        0.0
+      ],
+      "ball_initial_position": [
+        4.814637611084239,
+        1.1031988417004335,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05090304040892279,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        15.419652561580161,
+        -4.204779859115425,
+        0.04964098046186917
+      ]
+    },
+    {
+      "experiment_id": "field-05",
+      "seed": 46,
+      "role": "边锋-中",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_05.mp4",
+      "direction_deg": 2.9170072866277144,
+      "spawn_position": [
+        5.15,
+        0.0,
+        0.0
+      ],
+      "ball_initial_position": [
+        5.433708354015147,
+        -0.06564731420260804,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05064941924636125,
+      "maximum_ball_speed": 3.3800569439581936,
+      "final_ball_position": [
+        20.228184076991134,
+        0.6901539809862897,
+        0.04964098046186917
+      ]
+    },
+    {
+      "experiment_id": "field-06",
+      "seed": 47,
+      "role": "边锋-右",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_06.mp4",
+      "direction_deg": 30.313552003983293,
+      "spawn_position": [
+        4.6,
+        -1.3,
+        0.0
+      ],
+      "ball_initial_position": [
+        4.8820958798526375,
+        -1.227737184042092,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05193215247599401,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        15.444841945031824,
+        4.951197155077087,
+        0.04964098046186916
+      ]
+    },
+    {
+      "experiment_id": "field-07",
+      "seed": 48,
+      "role": "中场-左",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_07.mp4",
+      "direction_deg": -19.655880145393347,
+      "spawn_position": [
+        3.9,
+        1.2,
+        0.0
+      ],
+      "ball_initial_position": [
+        4.136774740257009,
+        1.0304779590253068,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.050798603992843076,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        16.55541661292461,
+        -3.409367049786883,
+        0.04964098046186918
+      ]
+    },
+    {
+      "experiment_id": "field-08",
+      "seed": 49,
+      "role": "中场-中",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_08.mp4",
+      "direction_deg": 1.6846843178962916,
+      "spawn_position": [
+        4.0,
+        0.0,
+        0.0
+      ],
+      "ball_initial_position": [
+        4.282230895378171,
+        -0.07173368590861828,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05065088056948748,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        15.125757187207968,
+        0.24845310821063352,
+        0.04964098046186919
+      ]
+    },
+    {
+      "experiment_id": "field-09",
+      "seed": 50,
+      "role": "中场-右",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_09.mp4",
+      "direction_deg": 22.666639488263204,
+      "spawn_position": [
+        3.9,
+        -1.2,
+        0.0
+      ],
+      "ball_initial_position": [
+        4.189203041877962,
+        -1.1659177382127683,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05084792009621692,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        16.133515542134955,
+        3.8266124652513946,
+        0.04964098046186918
+      ]
+    },
+    {
+      "experiment_id": "field-10",
+      "seed": 51,
+      "role": "前腰-左",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_10.mp4",
+      "direction_deg": -24.949699159927928,
+      "spawn_position": [
+        4.85,
+        1.1,
+        0.0
+      ],
+      "ball_initial_position": [
+        5.070124174009142,
+        0.9093554406315438,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.050881369778481886,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        15.69442626360272,
+        -4.037221117008922,
+        0.049640980461869155
+      ]
+    },
+    {
+      "experiment_id": "field-11",
+      "seed": 52,
+      "role": "前腰-中",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_11.mp4",
+      "direction_deg": 2.6630007660671438,
+      "spawn_position": [
+        5.0,
+        0.0,
+        0.0
+      ],
+      "ball_initial_position": [
+        5.283414536050056,
+        -0.06690441506755418,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05064978445159818,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        20.514447409690007,
+        0.6432680328698739,
+        0.049640980461869176
+      ]
+    },
+    {
+      "experiment_id": "field-12",
+      "seed": 53,
+      "role": "前腰-右",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_12.mp4",
+      "direction_deg": 29.241405827575676,
+      "spawn_position": [
+        4.85,
+        -1.1,
+        0.0
+      ],
+      "ball_initial_position": [
+        5.133398630024688,
+        -1.033028241025566,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.050934836141200986,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        16.93640875429917,
+        5.577918796726724,
+        0.04964098046186917
+      ]
+    },
+    {
+      "experiment_id": "field-13",
+      "seed": 54,
+      "role": "前锋-左",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_13.mp4",
+      "direction_deg": -32.06336845751035,
+      "spawn_position": [
+        5.75,
+        0.9,
+        0.0
+      ],
+      "ball_initial_position": [
+        5.961769898249671,
+        0.6729460192039707,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.052031406460197854,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        18.615565253083137,
+        -7.2561739305698785,
+        0.04964098046186915
+      ]
+    },
+    {
+      "experiment_id": "field-14",
+      "seed": 55,
+      "role": "前锋-中",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_14.mp4",
+      "direction_deg": 6.519801751656985,
+      "spawn_position": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "ball_initial_position": [
+        6.30714352908978,
+        -0.045418636464292776,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05064066676057975,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        17.188562650411285,
+        1.2018029970615365,
+        0.04964098046186916
+      ]
+    },
+    {
+      "experiment_id": "field-15",
+      "seed": 56,
+      "role": "前锋-右",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_15.mp4",
+      "direction_deg": 39.44440605136314,
+      "spawn_position": [
+        5.75,
+        -0.9,
+        0.0
+      ],
+      "ball_initial_position": [
+        6.032498758787753,
+        -0.7711805477290836,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05101121413071846,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        17.768879023969,
+        8.885916231813797,
+        0.04964098046186917
+      ]
+    },
+    {
+      "experiment_id": "field-16",
+      "seed": 57,
+      "role": "边锋-左",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_16.mp4",
+      "direction_deg": -26.572305244743394,
+      "spawn_position": [
+        4.6,
+        1.3,
+        0.0
+      ],
+      "ball_initial_position": [
+        4.814637611084239,
+        1.1031988417004335,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05090304040892279,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        14.431877365802992,
+        -3.7107383374284986,
+        0.04964098046186917
+      ]
+    },
+    {
+      "experiment_id": "field-17",
+      "seed": 58,
+      "role": "边锋-中",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_17.mp4",
+      "direction_deg": 2.9170072866277144,
+      "spawn_position": [
+        5.15,
+        0.0,
+        0.0
+      ],
+      "ball_initial_position": [
+        5.433708354015147,
+        -0.06564731420260804,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05064941924636125,
+      "maximum_ball_speed": 3.3800569439581936,
+      "final_ball_position": [
+        18.744857666051892,
+        0.6145809050116339,
+        0.04964098046186917
+      ]
+    },
+    {
+      "experiment_id": "field-18",
+      "seed": 59,
+      "role": "边锋-右",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_18.mp4",
+      "direction_deg": 30.313552003983293,
+      "spawn_position": [
+        4.6,
+        -1.3,
+        0.0
+      ],
+      "ball_initial_position": [
+        4.8820958798526375,
+        -1.227737184042092,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05193215247599401,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        14.916506157769065,
+        4.642313320393584,
+        0.04964098046186916
+      ]
+    },
+    {
+      "experiment_id": "field-19",
+      "seed": 60,
+      "role": "中场-左",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_19.mp4",
+      "direction_deg": -19.655880145393347,
+      "spawn_position": [
+        3.9,
+        1.2,
+        0.0
+      ],
+      "ball_initial_position": [
+        4.136774740257009,
+        1.0304779590253068,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.050798603992843076,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        15.461079925179456,
+        -3.018524184590387,
+        0.04964098046186918
+      ]
+    },
+    {
+      "experiment_id": "field-20",
+      "seed": 61,
+      "role": "中场-中",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_20.mp4",
+      "direction_deg": 1.6846843178962916,
+      "spawn_position": [
+        4.0,
+        0.0,
+        0.0
+      ],
+      "ball_initial_position": [
+        4.282230895378171,
+        -0.07173368590861828,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05065088056948748,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        17.188542389724276,
+        0.3091169926266902,
+        0.04964098046186919
+      ]
+    },
+    {
+      "experiment_id": "field-21",
+      "seed": 62,
+      "role": "中场-右",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_21.mp4",
+      "direction_deg": 22.666639488263204,
+      "spawn_position": [
+        3.9,
+        -1.2,
+        0.0
+      ],
+      "ball_initial_position": [
+        4.189203041877962,
+        -1.1659177382127683,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05084792009621692,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        18.04694901538249,
+        4.62572096944268,
+        0.04964098046186918
+      ]
+    },
+    {
+      "experiment_id": "field-22",
+      "seed": 63,
+      "role": "前腰-左",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_22.mp4",
+      "direction_deg": -24.949699159927928,
+      "spawn_position": [
+        4.85,
+        1.1,
+        0.0
+      ],
+      "ball_initial_position": [
+        5.070124174009142,
+        0.9093554406315438,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.050881369778481886,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        16.577406585024793,
+        -4.447980556245453,
+        0.049640980461869155
+      ]
+    },
+    {
+      "experiment_id": "field-23",
+      "seed": 64,
+      "role": "前腰-中",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_23.mp4",
+      "direction_deg": 2.6630007660671438,
+      "spawn_position": [
+        5.0,
+        0.0,
+        0.0
+      ],
+      "ball_initial_position": [
+        5.283414536050056,
+        -0.06690441506755418,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05064978445159818,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        18.096319317963832,
+        0.5308191310258397,
+        0.049640980461869176
+      ]
+    },
+    {
+      "experiment_id": "field-24",
+      "seed": 65,
+      "role": "前腰-右",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_24.mp4",
+      "direction_deg": 29.241405827575676,
+      "spawn_position": [
+        4.85,
+        -1.1,
+        0.0
+      ],
+      "ball_initial_position": [
+        5.133398630024688,
+        -1.033028241025566,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.050934836141200986,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        16.082172646802245,
+        5.099705188827845,
+        0.04964098046186917
+      ]
+    },
+    {
+      "experiment_id": "field-25",
+      "seed": 66,
+      "role": "前锋-左",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_25.mp4",
+      "direction_deg": -32.06336845751035,
+      "spawn_position": [
+        5.75,
+        0.9,
+        0.0
+      ],
+      "ball_initial_position": [
+        5.961769898249671,
+        0.6729460192039707,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.052031406460197854,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        15.172570944012678,
+        -5.09962339924684,
+        0.04964098046186915
+      ]
+    },
+    {
+      "experiment_id": "field-26",
+      "seed": 67,
+      "role": "前锋-中",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_26.mp4",
+      "direction_deg": 6.519801751656985,
+      "spawn_position": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "ball_initial_position": [
+        6.30714352908978,
+        -0.045418636464292776,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05064066676057975,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        17.111905760912038,
+        1.1930439190751179,
+        0.04964098046186916
+      ]
+    },
+    {
+      "experiment_id": "field-27",
+      "seed": 68,
+      "role": "前锋-右",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_27.mp4",
+      "direction_deg": 39.44440605136314,
+      "spawn_position": [
+        5.75,
+        -0.9,
+        0.0
+      ],
+      "ball_initial_position": [
+        6.032498758787753,
+        -0.7711805477290836,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05101121413071846,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        16.93472663546138,
+        8.199654197465025,
+        0.04964098046186917
+      ]
+    },
+    {
+      "experiment_id": "field-28",
+      "seed": 69,
+      "role": "边锋-左",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_28.mp4",
+      "direction_deg": -26.572305244743394,
+      "spawn_position": [
+        4.6,
+        1.3,
+        0.0
+      ],
+      "ball_initial_position": [
+        4.814637611084239,
+        1.1031988417004335,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05090304040892279,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        17.201098657020587,
+        -5.095780507397854,
+        0.04964098046186917
+      ]
+    },
+    {
+      "experiment_id": "field-29",
+      "seed": 70,
+      "role": "边锋-中",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_29.mp4",
+      "direction_deg": 2.9170072866277144,
+      "spawn_position": [
+        5.15,
+        0.0,
+        0.0
+      ],
+      "ball_initial_position": [
+        5.433708354015147,
+        -0.06564731420260804,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05064941924636125,
+      "maximum_ball_speed": 3.3800569439581936,
+      "final_ball_position": [
+        20.329319968646082,
+        0.6953066907118344,
+        0.04964098046186917
+      ]
+    },
+    {
+      "experiment_id": "field-30",
+      "seed": 71,
+      "role": "边锋-右",
+      "video": "E:\\tt1\\outputs\\videos\\field_batch\\t1_kick_field_30.mp4",
+      "direction_deg": 30.313552003983293,
+      "spawn_position": [
+        4.6,
+        -1.3,
+        0.0
+      ],
+      "ball_initial_position": [
+        4.8820958798526375,
+        -1.227737184042092,
+        0.05
+      ],
+      "goal_success": true,
+      "overall_success": true,
+      "robot_fell": false,
+      "ball_peak_height": 0.05193215247599401,
+      "maximum_ball_speed": 3.380056943958193,
+      "final_ball_position": [
+        15.328358464375468,
+        4.883096782076,
+        0.04964098046186916
+      ]
+    }
+  ]
+}

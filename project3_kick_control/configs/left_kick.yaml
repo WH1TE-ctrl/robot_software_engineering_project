@@ -1,0 +1,35 @@
+experiment:
+  name: left_flat_kick
+  seed: 44
+
+simulation:
+  environment: mock
+
+kick:
+  leg: left
+  direction_deg: 0.0
+  strength: 0.7
+
+ball:
+  initial_position: [0.35, 0.08, 0.11]
+
+keyframes:
+  SHIFT_WEIGHT:
+    duration: 0.5
+    joint_positions:
+      joint_00: 0.08
+      joint_01: -0.10
+      joint_02: 0.0
+      joint_03: 0.0
+      joint_04: 0.0
+      joint_05: 0.0
+    joint_velocities:
+      joint_00: 0.0
+      joint_01: 0.0
+      joint_02: 0.0
+      joint_03: 0.0
+      joint_04: 0.0
+      joint_05: 0.0
+    kp_scale: 1.0
+    kd_scale: 1.0
+    transition_type: quintic

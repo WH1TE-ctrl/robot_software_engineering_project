@@ -1,0 +1,11 @@
+[batch] Completed 3 trials
+[batch] CSV: outputs/logs/trials.csv
+[batch] summary_json: outputs/reports/summary.json
+[batch] summary_md: outputs/reports/summary.md
+[batch] contact_success_rate: outputs/figures/contact_success_rate.png
+[batch] direction_success_rate: outputs/figures/direction_success_rate.png
+[batch] goal_success_rate: outputs/figures/goal_success_rate.png
+[batch] direction_error: outputs/figures/direction_error.png
+[batch] ball_speed: outputs/figures/ball_speed.png
+[batch] ball_distance: outputs/figures/ball_distance.png
+[batch] recovery_time: outputs/figures/recovery_time.png

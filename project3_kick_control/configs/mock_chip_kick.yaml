@@ -1,0 +1,33 @@
+# Mock 环境高踢配置：不依赖 MuJoCo，用于指标与冲量验收。
+experiment:
+  name: mock_chip_kick
+  seed: 42
+
+simulation:
+  environment: mock
+  max_duration: 6.0
+  record_video: false
+  render: false
+
+kick:
+  mode: chip
+  leg: right
+  direction_deg: 0.0
+  strength: 0.85
+  chip:
+    enabled: true
+    target_loft_deg: 35.0
+    contact_foot_pitch_deg: -25.0
+    follow_through_height: 0.15
+    post_contact_z_boost: 1.5
+
+evaluation:
+  minimum_ball_distance: 0.5
+  minimum_ball_z_speed: 0.8
+  minimum_peak_height: 0.3
+  post_contact_no_fall_sec: 3.0
+
+mock:
+  success_probability: 1.0
+  fall_probability: 0.0
+  failure_mode: none

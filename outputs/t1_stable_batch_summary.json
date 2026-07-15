@@ -1,0 +1,23 @@
+{
+  "config_path": "project3_kick_control/configs/t1_kick_stable.yaml",
+  "total_trials": 30,
+  "contact_success_rate": 1.0,
+  "direction_success_rate": 1.0,
+  "goal_success_rate": 1.0,
+  "stability_success_rate": 1.0,
+  "overall_success_rate": 1.0,
+  "robot_fell_count": 0,
+  "mean_ball_distance": 3.8866824363301262,
+  "mean_maximum_ball_speed": 2.904066277549464,
+  "mean_direction_error_deg": 1.2540911162144834,
+  "failure_breakdown": {},
+  "ball_distance_vs_reference": 0.9957083601065738,
+  "success_criteria": {
+    "stability_success_rate >= 90%": true,
+    "robot_fell_count <= 3": true,
+    "contact_success_rate >= 90%": true,
+    "direction_success_rate >= 80%": true,
+    "mean_ball_distance >= 80% reference": true
+  },
+  "batch_passed": true
+}

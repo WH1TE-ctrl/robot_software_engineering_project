@@ -1,0 +1,38 @@
+[
+  {
+    "experiment_id": "chip-01",
+    "seed": 42,
+    "video": "/mnt/e/tt1/outputs/videos/chip_batch/t1_chip_kick_01.mp4",
+    "maximum_ball_z_speed": 5.870007195549141,
+    "ball_peak_height": 1.7747247651828204,
+    "goal_crossing_height": 1.5689140059236175,
+    "maximum_ball_speed": 6.648330559003036,
+    "robot_fell": false,
+    "chip_success": true,
+    "overall_success": true
+  },
+  {
+    "experiment_id": "chip-02",
+    "seed": 43,
+    "video": "/mnt/e/tt1/outputs/videos/chip_batch/t1_chip_kick_02.mp4",
+    "maximum_ball_z_speed": 5.870007195549141,
+    "ball_peak_height": 1.7746012966608578,
+    "goal_crossing_height": 1.5555390105893312,
+    "maximum_ball_speed": 6.648330559003036,
+    "robot_fell": false,
+    "chip_success": true,
+    "overall_success": true
+  },
+  {
+    "experiment_id": "chip-03",
+    "seed": 44,
+    "video": "/mnt/e/tt1/outputs/videos/chip_batch/t1_chip_kick_03.mp4",
+    "maximum_ball_z_speed": 5.8700072674104,
+    "ball_peak_height": 1.7615613140031432,
+    "goal_crossing_height": 1.6175004318125665,
+    "maximum_ball_speed": 6.6483306224514624,
+    "robot_fell": false,
+    "chip_success": true,
+    "overall_success": true
+  }
+]

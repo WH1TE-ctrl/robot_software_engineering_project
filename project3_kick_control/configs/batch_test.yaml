@@ -1,0 +1,22 @@
+experiment:
+  name: batch_flat_kick
+  seed: 42
+
+simulation:
+  environment: mock
+  record_video: false
+
+batch:
+  trials: 30
+  seed_start: 42
+  ball_position_noise_xy: 0.03
+  joint_position_noise: 0.01
+  torso_orientation_noise_deg: 1.0
+
+mock:
+  success_probability: 0.9
+  contact_noise_std: 0.02
+  direction_noise_deg: 5.0
+  speed_noise_std: 0.1
+  fall_probability: 0.05
+  failure_mode: none

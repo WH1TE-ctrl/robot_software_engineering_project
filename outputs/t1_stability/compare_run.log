@@ -1,0 +1,19 @@
+[t1] Running t1_kick ...
+  fell=False stability=True dist=3.90m err=1.2°
+[t1] Running t1_kick_lower_strength ...
+  fell=False stability=True dist=3.71m err=1.2°
+[t1] Running t1_kick_slower_recover ...
+  fell=False stability=True dist=3.90m err=1.2°
+[t1] Running t1_kick_stronger_balance ...
+  fell=False stability=True dist=3.90m err=1.2°
+[t1] Running t1_kick_stable ...
+  fell=False stability=True dist=3.90m err=1.2°
+[t1] Wrote outputs/t1_stability_comparison.json
+
+| variant | effective_contact | ball_distance | maximum_ball_speed | direction_error_deg | robot_fell | failure_stage | failure_reason | stability_success | overall_success | video_path |
+|---|---|---|---|---|---|---|---|---|---|---|
+| t1_kick | True | 3.9016827889808994 | 3.0999999999999996 | 1.2060487792202472 | False |  |  | True | True | outputs/videos/t1_kick.mp4 |
+| t1_kick_lower_strength | True | 3.7066482659927242 | 2.82 | 1.2060487792196426 | False |  |  | True | True | outputs/videos/t1_kick_lower_strength.mp4 |
+| t1_kick_slower_recover | True | 3.9016827889808994 | 3.0999999999999996 | 1.2060487792202472 | False |  |  | True | True | outputs/videos/t1_kick_slower_recover.mp4 |
+| t1_kick_stronger_balance | True | 3.9043729504893716 | 3.0999999999999996 | 1.2060487792202472 | False |  |  | True | True | outputs/videos/t1_kick_stronger_balance.mp4 |
+| t1_kick_stable | True | 3.9034345718601 | 2.904 | 1.2060487792199448 | False |  |  | True | True | outputs/videos/t1_kick_stable.mp4 |

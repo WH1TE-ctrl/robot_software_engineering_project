@@ -1,0 +1,7 @@
+numpy
+scipy
+PyYAML
+pandas
+matplotlib
+opencv-python
+mujoco

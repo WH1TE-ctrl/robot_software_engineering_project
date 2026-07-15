@@ -1,0 +1,71 @@
+<mujoco model="placeholder_kick_scene">
+  <!--
+    Placeholder kick scene for interface verification.
+    This is NOT a calibrated Booster T1 model. Replace robot.model_path with
+    project3_kick_control/models/booster_t1/scene.xml after extracting mesh assets.
+  -->
+  <compiler angle="radian" autolimits="true"/>
+  <option gravity="0 0 -9.81" timestep="0.002" integrator="RK4"/>
+
+  <visual>
+    <global offwidth="640" offheight="480"/>
+  </visual>
+
+  <default>
+    <joint damping="2" armature="0.01"/>
+    <geom friction="1.0 0.2 0.01" solref="0.02 1"/>
+  </default>
+
+  <worldbody>
+    <light pos="0 0 4" dir="0 0 -1" diffuse="0.8 0.8 0.8"/>
+    <camera name="side" pos="1.2 2.5 1.1" xyaxes="-1 0 0 0 -0.35 0.94"/>
+    <camera name="topdown" pos="2 0 5" xyaxes="1 0 0 0 1 0" mode="fixed"/>
+    <geom name="floor" type="plane" size="10 10 0.1" rgba="0.85 0.9 0.85 1"/>
+    <geom name="goal_marker" type="box" pos="3 0 0.5" size="0.03 0.75 0.5" contype="0" conaffinity="0" rgba="1 0 0 0.35"/>
+
+    <body name="torso" pos="0 0 0.85">
+      <geom name="torso_geom" type="box" size="0.14 0.12 0.22" mass="12"/>
+      <site name="imu" pos="0 0 0" size="0.01"/>
+      <geom name="left_foot_geom" type="box" pos="0 0.14 -0.42" size="0.14 0.05 0.02" rgba="0.4 0.4 0.4 1"/>
+
+      <body name="kick_base" pos="0 -0.12 -0.28">
+        <joint name="joint_00" type="hinge" axis="1 0 0" range="-0.6 0.6"/>
+        <geom type="capsule" fromto="0 0 0 0 0 -0.08" size="0.045" mass="0.5"/>
+        <body pos="0 0 -0.08">
+          <joint name="joint_01" type="hinge" axis="0 1 0" range="-1.2 1.2"/>
+          <geom type="capsule" fromto="0 0 0 0 0 -0.12" size="0.04" mass="0.4"/>
+          <body pos="0 0 -0.12">
+            <joint name="joint_02" type="hinge" axis="0 0 1" range="-1.0 1.0"/>
+            <geom type="capsule" fromto="0 0 0 0 0 -0.14" size="0.035" mass="1.5"/>
+            <body pos="0 0 -0.14">
+              <joint name="joint_03" type="hinge" axis="0 1 0" range="0 2.2"/>
+              <geom type="capsule" fromto="0 0 0 0 0 -0.14" size="0.035" mass="1.2"/>
+              <body pos="0 0 -0.14">
+                <joint name="joint_04" type="hinge" axis="0 1 0" range="-0.9 0.4"/>
+                <geom type="capsule" fromto="0 0 0 0.08 0 -0.04" size="0.03" mass="0.3"/>
+                <body name="kick_foot" pos="0.08 0 -0.04">
+                  <joint name="joint_05" type="hinge" axis="1 0 0" range="-0.5 0.5"/>
+                  <geom name="kick_foot_geom" type="box" size="0.12 0.05 0.02" pos="0.06 0 0" rgba="0.2 0.2 0.8 1"/>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+
+    <body name="ball" pos="0.35 -0.08 0.11">
+      <freejoint name="ball_free"/>
+      <geom name="ball_geom" type="sphere" size="0.11" mass="0.43" rgba="0.1 0.6 1 1"/>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <position name="act_00" joint="joint_00" kp="80" kv="4" ctrlrange="-0.6 0.6"/>
+    <position name="act_01" joint="joint_01" kp="80" kv="4" ctrlrange="-1.2 1.2"/>
+    <position name="act_02" joint="joint_02" kp="80" kv="4" ctrlrange="-1.0 1.0"/>
+    <position name="act_03" joint="joint_03" kp="90" kv="5" ctrlrange="0 2.2"/>
+    <position name="act_04" joint="joint_04" kp="70" kv="4" ctrlrange="-0.9 0.4"/>
+    <position name="act_05" joint="joint_05" kp="60" kv="3" ctrlrange="-0.5 0.5"/>
+  </actuator>
+</mujoco>

@@ -1,0 +1,53 @@
+# Placeholder joint mapping for the course project.
+#
+# These names are not real Booster T1 joint names. Replace this file with an
+# actual Booster T1 mapping when a verified MJCF/XML model or SDK definition is
+# available.
+
+interface_version: "1.0"
+robot_model: placeholder_humanoid
+description: "Placeholder mapping for Mock and early MuJoCo interface tests."
+
+joint_order:
+  - joint_00
+  - joint_01
+  - joint_02
+  - joint_03
+  - joint_04
+  - joint_05
+
+groups:
+  support_balance:
+    - joint_00
+    - joint_01
+  kick_leg:
+    - joint_02
+    - joint_03
+    - joint_04
+    - joint_05
+
+joint_limits:
+  joint_00:
+    position: [-0.6, 0.6]
+    velocity: 4.0
+    torque: 100.0
+  joint_01:
+    position: [-0.6, 0.6]
+    velocity: 4.0
+    torque: 100.0
+  joint_02:
+    position: [-1.2, 1.2]
+    velocity: 6.0
+    torque: 100.0
+  joint_03:
+    position: [-1.5, 0.3]
+    velocity: 6.0
+    torque: 100.0
+  joint_04:
+    position: [-0.8, 0.8]
+    velocity: 6.0
+    torque: 80.0
+  joint_05:
+    position: [-0.5, 0.5]
+    velocity: 4.0
+    torque: 60.0
